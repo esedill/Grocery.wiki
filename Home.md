@@ -1,3 +1,2 @@
 # Project Documentation for the Grocery App
-## Page 1
-### page 2
+[Functional Requirements Document](https://github.com/esedill/Grocery/wiki/Functional-Requirements-Document)

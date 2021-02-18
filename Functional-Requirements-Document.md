@@ -9,3 +9,9 @@
 |6| A user should be able to rate experience  | Med |   |
 |7| A customer should be able to view status of pre-Order| Med |   |
 |8| A customer should be able to price match a item | High|    |
+|9| Pay with Credit | High|  |
+|10| Pay with Debit | High |   |
+|11| Pay with Store credit | High |   |
+|12| Order containing 21+ Item | Extreme |
+|13| Contact for Order Status | Med |  |
+|14| Prep Order for pick up | Med |  |

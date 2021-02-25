@@ -17,3 +17,4 @@
 |14| Prep Order for pick up | Med |  |
 |15| Log-In  |  |
 |16| Log-Out |   |
+|17| Register| Med | None| 

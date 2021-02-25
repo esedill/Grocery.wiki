@@ -15,3 +15,5 @@
 |12| Order containing 21+ Item | Extreme |
 |13| Contact for Order Status | Med |  |
 |14| Prep Order for pick up | Med |  |
+|15| Log-In  |  |
+|16| Log-Out |   |
